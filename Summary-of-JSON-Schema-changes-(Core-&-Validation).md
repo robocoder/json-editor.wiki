@@ -20,7 +20,7 @@
 * "contentEncoding"
 * more formats: "iri", "iri-reference", "uri-template", "idn-email", "idn-hostname", "relative-json-pointer", "regex", "date", "time"
 
-### JSON Schema 2019-09
+### JSON Schema [2019-09](https://json-schema.org/draft/2019-09/release-notes.html)
 * by default, format is no longer an assertion.
 * $anchor
 * $defs (renamed from definitions)
